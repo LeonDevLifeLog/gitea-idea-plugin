@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+- Supports IntelliJ IDEA 2026.3 (build 263).
+
 ## [0.9.0] - 2026-08-02
 
 - Supports new versions of JetBrains IDEs.
