@@ -6,7 +6,7 @@
 
 ### Changed
 
-- Support IntelliJ IDEA 2026.3.
+- Support IntelliJ IDEA 2026.3 (build 263).
 - Allow SSH ports from 1 to 65535 in the settings.
 
 ### Removed
